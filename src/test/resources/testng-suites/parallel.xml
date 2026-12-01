@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationExercise Parallel Suite" parallel="classes" thread-count="4" verbose="1">
+    <listeners>
+        <listener class-name="com.ae.framework.listeners.TestListener"/>
+    </listeners>
+    <test name="Parallel Class Execution">
+        <packages>
+            <package name="com.ae.tests"/>
+        </packages>
+    </test>
+</suite>
