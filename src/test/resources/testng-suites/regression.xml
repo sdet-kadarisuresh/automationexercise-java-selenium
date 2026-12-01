@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationExercise Full Regression Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.ae.framework.listeners.TestListener"/>
+    </listeners>
+    <test name="All E-Commerce Tests">
+        <packages>
+            <package name="com.ae.tests"/>
+        </packages>
+    </test>
+</suite>
