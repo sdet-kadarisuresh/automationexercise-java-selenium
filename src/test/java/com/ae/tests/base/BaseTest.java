@@ -14,12 +14,13 @@ import org.testng.annotations.Parameters;
 import java.time.Duration;
 
 /**
- * Base test class handling per-thread WebDriver setup, clean teardown, and reusable user signup helpers.
+ * Base test class handling per-thread WebDriver setup, clean teardown, and
+ * reusable user signup helpers.
  */
 public abstract class BaseTest {
 
     @BeforeMethod(alwaysRun = true)
-    @Parameters({"browser"})
+    @Parameters({ "browser" })
     public void setUp(@Optional("") String browser) {
         WebDriver driver = DriverFactory.createDriver(browser);
         DriverManager.setDriver(driver);
@@ -41,7 +42,8 @@ public abstract class BaseTest {
     }
 
     /**
-     * Registers a fresh user on the fly so tests stay independent and safe for parallel runs.
+     * Registers a fresh user on the fly so tests stay independent and safe for
+     * parallel runs.
      */
     protected HomePage registerFreshUser(String name, String email, String password) {
         SignupFormPage signupForm = new HomePage()
@@ -59,8 +61,7 @@ public abstract class BaseTest {
                         "Haryana",
                         "Gurugram",
                         "122001",
-                        "0987654321"
-                )
+                        "0987654321")
                 .clickContinueToHome();
     }
 }
