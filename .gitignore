@@ -1,0 +1,25 @@
+# Build & Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs & Reports
+logs/
+allure-results/
+allure-report/
+screenshots/
+downloads/
+test-output/
+
+# OS
+.DS_Store
+Thumbs.db
