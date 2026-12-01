@@ -42,9 +42,12 @@ jobs:
           distribution: 'temurin'
           cache: 'maven'
 
+      - name: Verify Chrome on runner
+        run: google-chrome --version
+
       - name: Run Selenium TestNG Suite
         run: |
-          mvn test \
+          mvn -s .github/maven-settings.xml test \
             -DsuiteXmlFile=src/test/resources/testng-suites/${{ github.event.inputs.suite || 'smoke.xml' }} \
             -Dbrowser=${{ github.event.inputs.browser || 'chrome' }} \
             -Dheadless=true
